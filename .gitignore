@@ -1,0 +1,4 @@
+*.key
+*.pem
+artifact_c
+image_id.txt
